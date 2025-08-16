@@ -1,0 +1,11 @@
+.about .content-wrap .markdown div:has(> div){
+  display: flex; 
+  flex-wrap: wrap; 
+  gap: 20px; 
+  justify-content: space-between;
+}
+
+.about .content-wrap .markdown div:has(> strong){
+  flex: 1; 
+  width: 300px;
+}
